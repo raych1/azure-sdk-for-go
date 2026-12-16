@@ -44,3 +44,5 @@
 ## 0.1.0 (2021-12-02)
 
 * Template package validating release pipeline
+
+<!-- AutoPR test: bc5485c6-0a3d-417a-8428-a202b58c5d7d -->
